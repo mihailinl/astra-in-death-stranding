@@ -16,10 +16,15 @@ schema = 1
 [integration]
 id = "astra.death-stranding"
 name = "Astra in Death Stranding Director's Cut"
-version = "0.1.1"
+version = "0.1.2"
 authors = ["mihailinl"]
 license = "MIT AND BSD-3-Clause AND CC0-1.0" # ours: MIT; ReShade: BSD-3-Clause; ReShade.fxh: CC0-1.0
 repo = "https://github.com/mihailinl/astra-in-death-stranding"
+
+# She is drawn in the game: the config write below passes ${bridge_token} on, and the games catalogue refuses a
+# release that does so without saying it here (capability-undeclared).
+[integration.capabilities]
+companion = ["presentation"]
 
 [target]
 steam_appid = 1850570                        # DEATH STRANDING DIRECTOR'S CUT (Steam build 13300582)
